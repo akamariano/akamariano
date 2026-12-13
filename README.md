@@ -104,9 +104,9 @@ Estudio el **8.º semestre de Ingeniería en Ciencias y Sistemas** en la Univers
 | Periodo | Puesto | Dónde |
 | --- | --- | --- |
 | **Dic 2026 — hoy** | **Cloud Data Analyst** · puesto actual | <img src="assets/intouchcx.svg" width="16" height="16" alt="" align="top" /> **IntouchCX** · remoto |
-| Mar 2026 — hoy | Desarrollador freelance & Agente de Ventas | TechnoMaya |
+| Mar 2026 — hoy | Desarrollador freelance & Agente de Ventas | <img src="assets/technomaya.svg" width="16" height="16" alt="" align="top" /> TechnoMaya |
 | May 2026 — Dic 2026 | Mentor | <img src="assets/church.svg" width="16" height="16" alt="" align="top" /> The Church of Jesus Christ of Latter-day Saints |
-| Mar 2026 — Jul 2026 · Ene 2023 — Oct 2023 | Educador de Matemática y Física | Colegio Bilingüe El Castaño |
+| Mar 2026 — Jul 2026 · Ene 2023 — Oct 2023 | Educador de Matemática y Física | <img src="assets/el-castano.svg" width="16" height="16" alt="" align="top" /> Colegio Bilingüe El Castaño |
 | Ene 2024 — Feb 2026 | Executive Assistant, Team Lead & Volunteer Mentor: lideré a más de 150 colaboradores y potencié su rendimiento por medio de indicadores clave (KPI) | <img src="assets/church.svg" width="16" height="16" alt="" align="top" /> The Church of Jesus Christ of Latter-day Saints |
 
 ## Formación
