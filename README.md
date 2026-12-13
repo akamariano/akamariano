@@ -105,9 +105,9 @@ Estudio el **8.º semestre de Ingeniería en Ciencias y Sistemas** en la Univers
 | --- | --- | --- |
 | **Dic 2026 — hoy** | **Cloud Data Analyst** · puesto actual | <img src="assets/intouchcx.svg" width="16" height="16" alt="" align="top" /> **IntouchCX** · remoto |
 | Mar 2026 — hoy | Desarrollador freelance & Agente de Ventas | TechnoMaya |
-| May 2026 — Dic 2026 | Mentor | The Church of Jesus Christ of Latter-day Saints |
+| May 2026 — Dic 2026 | Mentor | <img src="assets/church.svg" width="16" height="16" alt="" align="top" /> The Church of Jesus Christ of Latter-day Saints |
 | Mar 2026 — Jul 2026 · Ene 2023 — Oct 2023 | Educador de Matemática y Física | Colegio Bilingüe El Castaño |
-| Ene 2024 — Feb 2026 | Executive Assistant, Team Lead & Volunteer Mentor | The Church of Jesus Christ of Latter-day Saints |
+| Ene 2024 — Feb 2026 | Executive Assistant, Team Lead & Volunteer Mentor: lideré a más de 150 colaboradores y potencié su rendimiento por medio de indicadores clave (KPI) | <img src="assets/church.svg" width="16" height="16" alt="" align="top" /> The Church of Jesus Christ of Latter-day Saints |
 
 ## Formación
 
@@ -118,7 +118,7 @@ Estudio el **8.º semestre de Ingeniería en Ciencias y Sistemas** en la Univers
 <summary><b>English</b></summary>
 <br />
 
-**Cloud Data Analyst at IntouchCX** (since December 11, 2026, remote) and 8th-semester Computer Science and Systems Engineering student at Universidad de San Carlos de Guatemala. I analyze data on Google Cloud Platform with SQL in BigQuery, build business intelligence models, and make Looker and Tableau dashboards that turn data into decisions. I also build full-stack software and know what runs underneath it: containers, Kubernetes on Google Cloud, the Linux kernel and networks.
+**Cloud Data Analyst at IntouchCX** (since December 11, 2026, remote) and 8th-semester Computer Science and Systems Engineering student at Universidad de San Carlos de Guatemala. I analyze data on Google Cloud Platform with SQL in BigQuery, build business intelligence models, and make Looker and Tableau dashboards that turn data into decisions. I also build full-stack software and know what runs underneath it: containers, Kubernetes on Google Cloud, the Linux kernel and networks. As a team lead I led over 150 collaborators and boosted their performance through key performance indicators (KPIs).
 
 Main stack: SQL, NoSQL, data analysis, BI, Looker, Tableau, Big Data, BigQuery and GCP. Portfolio: [akamariano.github.io/en](https://akamariano.github.io/en/).
 
