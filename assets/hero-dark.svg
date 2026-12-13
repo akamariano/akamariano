@@ -44,11 +44,13 @@
 <text x="810" y="366" class="mono" font-size="19" fill="#3ee8cf" fill-opacity="0.1">0</text>
 <text x="965" y="205" class="mono" font-size="16" fill="#3ee8cf" fill-opacity="0.1">*</text>
 <g transform="translate(64 52)">
-<rect width="384" height="40" rx="20" fill="#3ee8cf" fill-opacity="0.1" stroke="#3ee8cf" stroke-opacity=".5"/>
+<rect width="412" height="40" rx="20" fill="#3ee8cf" fill-opacity="0.1" stroke="#3ee8cf" stroke-opacity=".5"/>
 <rect x="6" y="6" width="74" height="28" rx="14" fill="#3ee8cf"/>
 <text x="43" y="25" text-anchor="middle" class="sans" font-size="13" font-weight="800" letter-spacing="1" fill="#04211d">AHORA</text>
 <circle cx="98" cy="20" r="4.5" fill="#25d366" class="pulse"/><circle cx="98" cy="20" r="4.5" fill="#25d366"/>
-<text x="114" y="26" class="sans" font-size="17" fill="#f5f5f7"><tspan font-weight="700" fill="#5ef0da">Cloud Data Analyst</tspan> en IntouchCX</text>
+<text x="114" y="26" class="sans" font-size="17" fill="#f5f5f7"><tspan font-weight="700" fill="#5ef0da">Cloud Data Analyst</tspan> en</text>
+<svg x="298" y="9" width="22" height="22" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#000"/><g fill="#4ce467" transform="translate(32 32) scale(0.8989) translate(-29.334 -18.510)"><path d="M 26.613281 23.632812 L 32.054688 23.632812 L 32.054688 36.230469 L 26.613281 36.230469 Z M 26.613281 23.632812 "/><path d="M 4.859375 25.285156 L 4.859375 36.230469 L 10.304688 36.230469 L 10.304688 25.285156 C 10.304688 14.75 18.816406 6.222656 29.335938 6.222656 C 39.851562 6.222656 48.367188 14.75 48.367188 25.285156 L 48.367188 36.230469 L 53.808594 36.230469 L 53.808594 25.285156 C 53.808594 11.753906 42.847656 0.769531 29.335938 0.769531 C 15.824219 0.769531 4.859375 11.753906 4.859375 25.285156 Z M 4.859375 25.285156 "/><path d="M 15.726562 21.140625 L 15.726562 36.25 L 21.171875 36.25 L 21.171875 18.546875 C 21.171875 18.355469 21.324219 18.199219 21.519531 18.199219 L 37.148438 18.199219 C 37.34375 18.199219 37.5 18.355469 37.5 18.546875 L 37.5 36.230469 L 42.941406 36.230469 L 42.941406 21.121094 C 42.941406 16.484375 39.191406 12.746094 34.582031 12.746094 L 24.105469 12.746094 C 19.480469 12.746094 15.726562 16.503906 15.726562 21.140625 Z M 15.726562 21.140625 "/></g></svg>
+<text x="326" y="26" class="sans" font-size="17" fill="#f5f5f7">IntouchCX</text>
 </g>
 <text x="60" y="172" class="sans" font-size="74" font-weight="800" letter-spacing="-2.5" fill="#f5f5f7">Mariano Roberto</text>
 <text x="60" y="252" class="sans" font-size="74" font-weight="800" letter-spacing="-2.5" fill="url(#name)">Rac Noguera</text>

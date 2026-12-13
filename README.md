@@ -15,7 +15,7 @@
 
 ## Ahora
 
-> **Cloud Data Analyst en IntouchCX**, desde el 11 de diciembre de 2026, en remoto.
+> <img src="assets/intouchcx.svg" width="22" height="22" alt="IntouchCX" align="top" /> **Cloud Data Analyst en IntouchCX**, desde el 11 de diciembre de 2026, en remoto.
 >
 > Analizo datos operativos en **Google Cloud Platform**: consultas SQL en **BigQuery** sobre grandes volúmenes de datos, modelos de **inteligencia de negocios** y tableros en **Looker** y **Tableau** para tomar decisiones en la operación.
 
@@ -103,7 +103,7 @@ Estudio el **8.º semestre de Ingeniería en Ciencias y Sistemas** en la Univers
 
 | Periodo | Puesto | Dónde |
 | --- | --- | --- |
-| **Dic 2026 — hoy** | **Cloud Data Analyst** · puesto actual | **IntouchCX** · remoto |
+| **Dic 2026 — hoy** | **Cloud Data Analyst** · puesto actual | <img src="assets/intouchcx.svg" width="16" height="16" alt="" align="top" /> **IntouchCX** · remoto |
 | Mar 2026 — hoy | Desarrollador freelance & Agente de Ventas | TechnoMaya |
 | May 2026 — Dic 2026 | Mentor | The Church of Jesus Christ of Latter-day Saints |
 | Mar 2026 — Jul 2026 · Ene 2023 — Oct 2023 | Educador de Matemática y Física | Colegio Bilingüe El Castaño |
